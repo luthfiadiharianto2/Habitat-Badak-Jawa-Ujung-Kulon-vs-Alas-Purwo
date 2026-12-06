@@ -1,0 +1,22 @@
+lokasi,model,skor,std_seed
+Semenanjung Ujung Kulon,A_scratch,0.99961966,0.00013997545
+Semenanjung Ujung Kulon,B_mae,0.9940917,0.0042196824
+Semenanjung Ujung Kulon,D_mae_tanpa_iklim,0.99443394,0.0044601853
+Gunung Honje,A_scratch,0.48114106,0.061368216
+Gunung Honje,B_mae,0.872171,0.025042865
+Gunung Honje,D_mae_tanpa_iklim,0.63029224,0.098179765
+Alas Purwo,A_scratch,0.025364056,0.018455233
+Alas Purwo,B_mae,0.42209896,0.16971843
+Alas Purwo,D_mae_tanpa_iklim,0.61277866,0.18222414
+Halimun-Salak,A_scratch,0.00048285665,0.00017051809
+Halimun-Salak,B_mae,0.015125062,0.014254424
+Halimun-Salak,D_mae_tanpa_iklim,0.004879054,0.0052619874
+Cikepuh,A_scratch,0.069576554,0.030087486
+Cikepuh,B_mae,0.18057142,0.059759956
+Cikepuh,D_mae_tanpa_iklim,0.103530556,0.065262735
+Meru Betiri,A_scratch,0.0012462618,0.00056600664
+Meru Betiri,B_mae,0.07009329,0.05140934
+Meru Betiri,D_mae_tanpa_iklim,0.36127236,0.10504816
+Baluran,A_scratch,0.0011481436,0.0009386514
+Baluran,B_mae,0.029787024,0.022403719
+Baluran,D_mae_tanpa_iklim,0.077442415,0.02403091

@@ -1,0 +1,5 @@
+model,roc_auc_mean,pr_auc_mean,f1@0.5_mean,roc_auc_std,pr_auc_std,f1@0.5_std
+A_scratch,1.0,1.0000000000000002,1.0,0.0,0.0,0.0
+B_mae,1.0,1.0,1.0,0.0,1.2819751242557092e-16,0.0
+D_mae_tanpa_iklim,1.0,1.0,1.0,0.0,1.2819751242557092e-16,0.0
+C_regresi_logistik,1.0,1.0,0.9824561403508771,,,
